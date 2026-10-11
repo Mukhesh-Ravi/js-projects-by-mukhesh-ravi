@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+h1 {
+    font-family: 'DM Serif', cursive;
+    color: #333;
+    text-align: center;
+    margin: 10px 0 15px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 96%;
+    margin: auto;
+}
+
+.notes {
+order: 1;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 10px;
+width: 100%;
+}
+
+.note {
+    position: relative;
+    width: 31%;
+    height: 85px;
+    padding: 10px;
+    overflow-wrap: anywhere;
+    border-radius: 3px;
+}
+
+.note p {
+    margin: 0;
+    font-size: 11px;
+}
+
+.note button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: #e54b3a;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.input-container {
+    order: 2;
+    position: relative;
+    width: 31%;
+    margin-top: 15px;
+    align-self: center;
+}
+
+textarea {
+    width: 100%;
+    height: 65px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #fefec0;
+    border: none;
+    box-shadow: 0 1px 5px #ddd;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    resize: none;
+}
+
+.input-container button {
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    background: transparent;
+    color: #888;
+    border: none;
+    cursor: pointer;
+
+}
+
+.input-container button:hover {
+    transform: scale(1.2);
+}
