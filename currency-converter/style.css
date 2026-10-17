@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.cotainer {
+    background-color: #F8D800;
+    text-align: center;
+    padding: 40px 60px;
+    border-radius: 16px;
+    max-width: 90%;
+}
+
+.cotainer h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.inputForm form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputForm p {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.dropDown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    margin-top: 16px;
+    width: 100%;
+}
+
+.dropDown select {
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.dropDown p{
+    margin: 2px 4px;
+}
+
+.currency2 {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.inputForm button{
+    min-width: 100%;
+    background-color: #007bff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.inputForm form input{
+    min-width: 100%;
+    border-radius: 8px;
+    border: none;
+    min-height: 2rem;
+    padding-left: 8px;
+}
+
+
+.resultMsg {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.errorMsg {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #d9534f; 
+    text-align: center;
+    display: none; 
+}
