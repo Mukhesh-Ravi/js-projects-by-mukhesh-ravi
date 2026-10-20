@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="alertModal" class="modal-overlay">
+        <div class="modal-box">
+            <span id="closeModal" class="close-btn">&times;</span>
+            <p>Please fill in all fields.</p>
+            <button id="okModalBtn" class="ok-btn">OK</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>To-Do List</h1>
+            <input type="text" id="searchInput" placeholder="Search tasks...">
+        </div>
+
+        <div class="form-card">
+            <form id="todoForm" novalidate>
+                <input type="text" id="taskInput" placeholder="Add your to-do task...">
+                <input type="date" id="dateInput">
+                <input type="time" id="timeInput">
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
